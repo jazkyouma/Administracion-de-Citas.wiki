@@ -1,6 +1,6 @@
-### Programa que simulará un sistema de administración de citas para un consultorio clínico. 
+**Programa que simulará un sistema de administración de citas para un consultorio clínico. **
 
-**Instalación y Configuración**
+### Instalación y Configuración
 
 1. Requisitos Previos
 - Java Development Kit (JDK) 8 o superior.
@@ -25,7 +25,7 @@
 - Crea la carpeta db dentro del proyecto.
   Asegúrate de que esta carpeta contenga un archivo .gitignore con el siguiente contenido para evitar subir los archivos de datos al repositorio: *.csv
 
-**Uso del Programa**
+### Uso del Programa
 
 1. Inicio
 - Ejecuta el programa con el siguiente comando: java -jar SistemaCitas.jar
@@ -38,7 +38,7 @@
 - Mostrar Citas: Visualiza todas las citas registradas.
 - Salir: Finaliza el programa.
 
-**Seguridad**
+### Seguridad
 El programa cuenta con un sistema de autenticación para administradores. Introduce el ID de administrador y la contraseña correspondiente para acceder.
 
 1. Validaciones
